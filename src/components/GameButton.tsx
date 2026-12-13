@@ -1,0 +1,3 @@
+import React from 'react';import {Pressable,Text,StyleSheet} from 'react-native';import {C} from '../theme/colors';
+export default function GameButton({title,onPress,secondary=false,disabled=false}:{title:string;onPress:()=>void;secondary?:boolean;disabled?:boolean}){return <Pressable disabled={disabled} onPress={onPress} style={[s.btn,secondary&&s.secondary,disabled&&{opacity:.5}]}><Text style={[s.text,secondary&&{color:C.navy}]}>{title}</Text></Pressable>}
+const s=StyleSheet.create({btn:{backgroundColor:C.orange,paddingVertical:13,paddingHorizontal:18,borderRadius:11,alignItems:'center',justifyContent:'center'},secondary:{backgroundColor:C.white,borderWidth:1,borderColor:'#E7DCCB'},text:{fontSize:15,fontWeight:'800',color:C.white}});
